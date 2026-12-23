@@ -33,19 +33,23 @@
             ☰
         </button>
 
-        <nav class="nav-links" id="navLinks">
+      <nav class="nav-links" id="navLinks">
 
-            <a href="index.php" class="active">HOME</a>
+    <a href="index.php" class="active">HOME</a>
 
-            <a href="about.php">ABOUT</a>
+    <a href="about.php">ABOUT</a>
 
-            <a href="services.php">SERVICES</a>
+    <a href="services.php">SERVICES</a>
 
-            <a href="packages.php">MENU</a>
+    <a href="packages.php">MENU</a>
 
-            <a href="contact.php" class="contact-link">CONTACT</a>
+    <a href="contact.php">CONTACT</a>
 
-        </nav>
+    <a href="login.php" class="contact-link">LOGIN</a>
+
+    <a href="register.php" class="contact-link">REGISTER</a>
+
+</nav>
 
     </header>
 
