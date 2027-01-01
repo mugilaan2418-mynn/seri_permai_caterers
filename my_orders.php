@@ -207,9 +207,18 @@ $result = $stmt->get_result();
 
         <?php while ($order = $result->fetch_assoc()): ?>
 
-            <?php
-            $status = strtolower($order["booking_status"] ?? "pending");
-            ?>
+          <?php
+$status = strtolower($order["booking_status"] ?? "pending");
+
+$statusLabels = [
+    "pending" => "Waiting for Approval",
+    "approved" => "Booking Approved",
+    "rejected" => "Booking Rejected",
+    "completed" => "Event Completed"
+];
+
+$statusText = $statusLabels[$status] ?? ucfirst($status);
+?>
 
             <div class="order-card">
 
@@ -220,9 +229,9 @@ $result = $stmt->get_result();
                 <div>
                     Booking Status:
 
-                    <span class="status <?php echo htmlspecialchars($status); ?>">
-                        <?php echo htmlspecialchars($status); ?>
-                    </span>
+                   <span class="status <?php echo htmlspecialchars($status); ?>">
+    <?php echo htmlspecialchars($status); ?>
+</span>
                 </div>
 
                 <div class="order-details">
